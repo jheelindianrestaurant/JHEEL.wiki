@@ -1,6 +1,7 @@
 Indian cuisine is renowned for its rich flavours and vibrant spices, but it is often associated with heavy and unhealthy ingredients. However, with a few tips and tricks, it is possible to incorporate nutritious ingredients into your Indian meals without compromising on taste. If you are looking for the [best Indian restaurants Norwest](https://jheel.com.au/) read on for some guidance on how to make healthy choices when it comes to Indian cuisine.
  
-## Choose whole grains over refined grains. One of the easiest ways to make Indian food healthier is by choosing whole grains over refined grains. Instead of white rice, opt for brown rice or quinoa. Instead of white flour naan, try whole wheat or multigrain bread. Whole grains are a great source of fibre and nutrients, and they can help keep you feeling fuller for longer.
+## Choose whole grains over refined grains. 
+One of the easiest ways to make Indian food healthier is by choosing whole grains over refined grains. Instead of white rice, opt for brown rice or quinoa. Instead of white flour naan, try whole wheat or multigrain bread. Whole grains are a great source of fibre and nutrients, and they can help keep you feeling fuller for longer.
 
  **## Use healthy cooking methods**. The way you cook your food can also make a big difference in its nutritional value. Avoid deep-frying and instead opt for healthier cooking methods like baking, grilling, or roasting. You can also use non-stick cookware to reduce the amount of oil you need to use. Another great way to add flavour without adding calories is by using herbs and spices instead of salt or butter.
  Incorporate more vegetables and legumes
