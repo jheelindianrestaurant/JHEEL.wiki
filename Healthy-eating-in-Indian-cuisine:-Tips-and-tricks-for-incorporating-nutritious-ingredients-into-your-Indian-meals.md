@@ -3,7 +3,8 @@ Indian cuisine is renowned for its rich flavours and vibrant spices, but it is o
 ## Choose whole grains over refined grains. 
 One of the easiest ways to make Indian food healthier is by choosing whole grains over refined grains. Instead of white rice, opt for brown rice or quinoa. Instead of white flour naan, try whole wheat or multigrain bread. Whole grains are a great source of fibre and nutrients, and they can help keep you feeling fuller for longer.
 
- **## Use healthy cooking methods**. The way you cook your food can also make a big difference in its nutritional value. Avoid deep-frying and instead opt for healthier cooking methods like baking, grilling, or roasting. You can also use non-stick cookware to reduce the amount of oil you need to use. Another great way to add flavour without adding calories is by using herbs and spices instead of salt or butter.
+  ## Use healthy cooking methods 
+The way you cook your food can also make a big difference in its nutritional value. Avoid deep-frying and instead opt for healthier cooking methods like baking, grilling, or roasting. You can also use non-stick cookware to reduce the amount of oil you need to use. Another great way to add flavour without adding calories is by using herbs and spices instead of salt or butter.
  Incorporate more vegetables and legumes
  Indian cuisine is known for its delicious vegetable dishes, so why not take advantage of that? Incorporating more vegetables and legumes into your meals is a great way to add nutrients and fibre. Try dishes like chana masala (chickpea curry), saag paneer (spinach and paneer cheese), or baingan bharta (roasted eggplant). You can also experiment with different types of lentils like masoor dal, toor dal, or chana dal.
 
