@@ -10,5 +10,6 @@ The way you cook your food can also make a big difference in its nutritional val
 
  Protein is an essential nutrient that helps keep us full and supports muscle growth and repair. When it comes to Indian cuisine, there are plenty of delicious protein sources to choose from. However, some options are healthier than others. Instead of fatty cuts of meat like lamb or beef, opt for leaner options like chicken or fish. You can also incorporate plant-based proteins like tofu or tempeh.
  
-Conclusion
+## Conclusion
+
  Indian cuisine can be a great source of healthy and nutritious meals, as long as you make the right choices. When dining at the best Indian restaurants in Norwest, be sure to choose whole grains, healthy cooking methods, vegetables and legumes, and lean proteins. With these tips and tricks, you can enjoy the delicious flavours of Indian cuisine without compromising on your health goals.
